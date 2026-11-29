@@ -10,7 +10,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 $plugin->component = 'local_frontpage';
-$plugin->version = 2026010126;
+$plugin->version = 2026010127;
 $plugin->requires = 2024100700;
 $plugin->maturity = MATURITY_BETA;
-$plugin->release = '0.19.8-beta';
+$plugin->release = '0.19.9-beta';
