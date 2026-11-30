@@ -66,7 +66,8 @@ final class authoring {
         return html_writer::link(
             $url,
             self::icon($icon) . html_writer::span(s($label), $compact ? 'sr-only' : ''),
-            ['class' => $compact ? 'local-frontpage-icon-button' : 'btn btn-outline-secondary',
+            ['class' => ($compact ? 'local-frontpage-icon-button' : 'btn btn-outline-secondary')
+                . ' local-frontpage-internal-action',
             'aria-label' => $label,
             'title' => $label] + $attributes
         );
@@ -106,8 +107,9 @@ final class authoring {
                 new moodle_url($url, $params + [ 'sesskey' => sesskey() ])
             )
             . html_writer::tag('button', self::icon($icon) . html_writer::span(s($label), $primary || $labelled ? '' : 'sr-only'), [
-                'type' => 'submit', 'class' => $primary ? 'btn btn-primary'
-                    : ($labelled ? 'btn btn-outline-secondary' : 'local-frontpage-icon-button'),
+                'type' => 'submit', 'class' => ($primary ? 'btn btn-primary'
+                    : ($labelled ? 'btn btn-outline-secondary' : 'local-frontpage-icon-button'))
+                    . ' local-frontpage-internal-action',
                 'aria-label' => $label,
             'title' => $label]),
             [ 'method' => 'post', 'action' => $url->out(false), 'class' => 'd-inline-block' ]

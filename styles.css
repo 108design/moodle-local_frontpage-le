@@ -1840,8 +1840,18 @@ body.local-frontpage-editor-sidebar-ready .local-frontpage-editor-header { displ
 
 .local-frontpage-icon-button {align-items:center;appearance:none;background:transparent;border:0;border-radius:.25rem;color:var(--bs-body-color,#212529);cursor:pointer;display:inline-flex;justify-content:center;line-height:1;min-width:2rem;min-height:2rem;padding:.35rem;text-decoration:none;}
 .local-frontpage-icon-button .icon {margin:0;width:1rem;height:1rem;}
-.local-frontpage-icon-button:hover,.local-frontpage-icon-button:focus-visible {background:var(--bs-secondary-bg,#e9ecef);color:var(--bs-primary,#0f6cbf);text-decoration:none;}
-.local-frontpage-icon-button:focus-visible {outline:2px solid var(--bs-primary,#0f6cbf);outline-offset:2px;}
+.local-frontpage-icon-button:is(:any-link,:hover,:focus,:focus-visible,:active) {color:var(--bs-body-color,#212529)!important;text-decoration:none!important;}
+.local-frontpage-icon-button:is(:hover,:focus,:focus-visible,:active) {background:var(--bs-secondary-bg,#e9ecef);}
+.local-frontpage-icon-button:focus-visible {outline:2px solid var(--bs-body-color,#212529);outline-offset:2px;}
+.local-frontpage-icon-button:is(:any-link,:hover,:focus,:focus-visible,:active) .icon {color:inherit!important;}
+
+/* Authoring links/buttons have their own palette; authored content links stay outside it. */
+.local-frontpage-internal-action.btn-outline-secondary {background:#fff!important;border-color:#334155!important;color:#334155!important;}
+.local-frontpage-internal-action.btn-outline-secondary:is(:hover,:focus,:focus-visible,:active) {background:#e9ecef!important;border-color:#334155!important;color:#334155!important;text-decoration:none!important;}
+.local-frontpage-internal-action.btn-primary {background:#334155!important;border-color:#334155!important;color:#fff!important;}
+.local-frontpage-internal-action.btn-primary:is(:hover,:focus,:focus-visible,:active) {background:#1e293b!important;border-color:#1e293b!important;color:#fff!important;}
+.local-frontpage-internal-action:is(:any-link,:hover,:focus,:focus-visible,:active) .icon {color:inherit!important;}
+.local-frontpage-internal-action:focus-visible {box-shadow:none!important;outline:2px solid var(--bs-body-color,#212529);outline-offset:2px;}
 
 .local-frontpage-code-editor {border:1px solid var(--bs-border-color,#ced4da);border-radius:.375rem;overflow:hidden;max-width:100%;}
 .local-frontpage-code-editor .cm-editor {min-height:28rem;}
