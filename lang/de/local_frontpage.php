@@ -7,7 +7,6 @@
  * @copyright 2026 Andreas Giesen <andreas@108design.com>
  * @license 108design source-available software license; see LICENSE.md
  */
-
 $string['action_down'] = 'Nach unten';
 $string['action_duplicate'] = 'Duplizieren';
 $string['action_remove'] = 'Entfernen';
@@ -116,7 +115,7 @@ $string['invalidcustomcolor'] = 'Geben Sie einen unterstützten CSS-Farbwert ein
 $string['lengthvalue'] = 'Eigene Größe';
 $string['lengthvalue_help'] = 'Tragen Sie eine unterstützte CSS-Länge wie 24px, 2rem oder 80% ein. Wählen Sie dazu den Modus „Eigener Wert“.';
 $string['linkexistingactivityadvanced'] = 'Vorhandene Kursaktivität verknüpfen (erweitert)';
-$string['locktimeout'] = 'Die Seite wird gerade bearbeitet. Versuchen Sie es erneut.';
+$string['locktimeout'] = 'Die Daten werden gerade durch einen anderen Vorgang bearbeitet. Versuchen Sie es erneut.';
 $string['loggedinfrontpageid'] = 'Startseite für angemeldete Nutzer/innen';
 $string['loggedinfrontpageid_help'] = 'Dieselbe Seite kann Gästen und angemeldeten Nutzer/innen dienen. Schalten Sie „Moodle-Startseite ersetzen“ aus, um für beide Gruppen zur nativen Startseite zurückzukehren.';
 $string['mediaalt'] = 'Alternativtext';

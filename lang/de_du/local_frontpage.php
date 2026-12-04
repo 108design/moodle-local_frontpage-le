@@ -7,7 +7,6 @@
  * @copyright 2026 Andreas Giesen <andreas@108design.com>
  * @license 108design source-available software license; see LICENSE.md
  */
-
 $string['assignedpage'] = 'Wähle vor dem Löschen unter „Einstellungen“ eine andere Seite oder die native Moodle-Startseite.';
 $string['backgroundpositioninvalid'] = 'Gib für beide Achsen Prozentwerte zwischen 0 und 100 ein.';
 $string['colourvalue_help'] = 'Trage einen unterstützten Farbwert ein, zum Beispiel #334455. Wähle im zugehörigen Farbfeld „Eigener Wert“.';
@@ -25,7 +24,7 @@ $string['historyreadonly'] = 'Gesicherte Entwurfsstände sind unveränderlich. S
 $string['homepagelimit'] = 'Du kannst bis zu fünf Startseiten anlegen.';
 $string['invalidcustomcolor'] = 'Gib einen unterstützten CSS-Farbwert ein.';
 $string['lengthvalue_help'] = 'Trage eine unterstützte CSS-Länge wie 24px, 2rem oder 80% ein. Wähle dazu den Modus „Eigener Wert“.';
-$string['locktimeout'] = 'Die Seite wird gerade bearbeitet. Versuche es erneut.';
+$string['locktimeout'] = 'Die Daten werden gerade durch einen anderen Vorgang bearbeitet. Versuche es erneut.';
 $string['loggedinfrontpageid_help'] = 'Dieselbe Seite kann Gästen und angemeldeten Nutzer/innen dienen. Schalte „Moodle-Startseite ersetzen“ aus, um für beide Gruppen zur nativen Startseite zurückzukehren.';
 $string['mediaaspectinvalid'] = 'Gib ein positives Seitenverhältnis ein, z. B. 21 / 9 oder 1.5.';
 $string['mediaaspectvalue_help'] = 'Gib ein positives Verhältnis wie 21 / 9 oder einen Dezimalwert wie 1.5 ein.';
@@ -61,5 +60,4 @@ $string['uisampletext'] = 'Füge eigene Inhalte hinzu und passe ihre Darstellung
 $string['uipagesintro'] = 'Bereite bis zu fünf Startseiten vor. Wähle unter „Einstellungen“ die Seiten für Gäste und angemeldete Nutzer/innen aus, bevor du sie veröffentlichst.';
 $string['title_help'] = 'Wähle einen Titel, unter dem du die Seite in der Seitenliste und im Browser-Tab wiedererkennst.';
 $string['updateinfo_choice'] = 'Kontrolliere vor dem Fortfahren die Paketquelle und Moodles Prüfergebnisse. Mit „{$a}“ unten kannst du abbrechen.';
-
 $string['pagehelp_pageoptions_article'] = '<p>Über „Seitenoptionen“ kannst du den Seitentitel und die Breite innerhalb des nativen Moodle-Rahmens ändern. Diese Metadaten gelten unmittelbar. Inhaltsänderungen bleiben bis zur Veröffentlichung im Entwurf.</p>';

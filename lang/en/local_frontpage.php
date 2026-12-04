@@ -7,7 +7,6 @@
  * @copyright 2026 Andreas Giesen <andreas@108design.com>
  * @license 108design source-available software license; see LICENSE.md
  */
-
 $string['action_down'] = 'Move down';
 $string['action_duplicate'] = 'Duplicate';
 $string['action_remove'] = 'Remove';
@@ -116,7 +115,7 @@ $string['invalidcustomcolor'] = 'Enter a supported CSS colour value.';
 $string['lengthvalue'] = 'Custom size';
 $string['lengthvalue_help'] = 'Enter a supported CSS length such as 24px, 2rem or 80%. The selected size mode must be "Custom".';
 $string['linkexistingactivityadvanced'] = 'Link existing course activity (advanced)';
-$string['locktimeout'] = 'The page is busy. Please try again.';
+$string['locktimeout'] = 'Another process is updating the data. Please try again.';
 $string['loggedinfrontpageid'] = 'Site home for logged-in users';
 $string['loggedinfrontpageid_help'] = 'The same page can serve guests and logged-in users. Disable "Replace site home" to return both groups to native site home.';
 $string['mediaalt'] = 'Alternative text';
