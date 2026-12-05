@@ -117,6 +117,7 @@ function local_frontpage_coursemodule_standard_elements($wrapper, \MoodleQuickFo
  * @param \MoodleQuickForm $form Native form receiving the controls.
  */
 function local_frontpage_coursemodule_definition_after_data(\moodleform_mod $wrapper, \MoodleQuickForm $form): void {
+    \local_frontpage\local\native_resource_form::prepare($wrapper, $form);
     if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'GET' || !$form->elementExists('frontpagereturntoken')
             || !$form->elementExists('visible') || $wrapper->get_coursemodule()) {
         return;

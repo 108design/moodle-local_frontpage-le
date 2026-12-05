@@ -56,3 +56,5 @@ Use the page CSS action in the editor to save a stylesheet in the current draft.
 This release is available free of charge under the 108design Software License.
 
 See [LICENSE.md](LICENSE.md) for the terms and Moodle Marketplace permission.
+
+Saving a Frontpage resource's native activity settings preserves its existing availability. An explicit visibility change still takes effect.
